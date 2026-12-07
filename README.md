@@ -1,35 +1,53 @@
-<h1 align="center">Zareen Farhat Hazarika</h1>
-<p align="center"><strong>Android Development · Computer Vision · Creative Coding</strong></p>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=6D28D9&amp;height=175&amp;section=header&amp;text=CODEWITHZ4R&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=38" alt="CodeWithZ4R" />
+</p>
 
-## Hey, I’m Zar.
+<h1 align="center">Hey, I’m Zareen Farhat Hazarika.</h1>
 
-I’m a B.Tech CSE student from Guwahati. I build Android apps with
-**Flutter and Dart in Android Studio**, and I use **Python and OpenCV**
-to experiment with what a camera can do in real time.
+<p align="center">
+  <strong>Flutter &amp; Android Development · Computer Vision · Filmmaking</strong>
+</p>
 
-Photography and filmmaking shape the projects I’m drawn to. A lot of
-my ideas start with a shot I want to make. Gesture Filter started with
-a rectangle in OpenCV and ended with me pulling my live webcam feed
-apart with my hands.
+<p align="center">
+  B.Tech CSE student from Guwahati, Assam. I work on Android apps with Flutter
+  and build real-time camera effects with Python. Photography and filmmaking
+  are usually where the ideas start.
+</p>
+
+## What I work with
+
+**📱 Mobile development**
+
+![Flutter](https://img.shields.io/badge/Flutter-0369A1?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-075985?style=for-the-badge&logo=dart&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-166534?style=for-the-badge&logo=androidstudio&logoColor=white)
+
+**🎞️ Computer vision & creative coding**
+
+![Python](https://img.shields.io/badge/Python-FACC15?style=for-the-badge&logo=python&logoColor=172554)
+![OpenCV](https://img.shields.io/badge/OpenCV-6D28D9?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0F766E?style=for-the-badge&logo=mediapipe&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-3730A3?style=for-the-badge&logo=numpy&logoColor=white)
+
+**🛠️ Development & post-production**
+
+![Git](https://img.shields.io/badge/Git-C2410C?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-BE185D?style=for-the-badge&logo=davinciresolve&logoColor=white)
+![Lightroom](https://img.shields.io/badge/Lightroom-1E3A8A?style=for-the-badge&logo=adobelightroom&logoColor=white)
 
 ## Featured project
 
-### [Gesture Filter](https://github.com/CodeWithZ4R/gesture-filter)
+### 🎬 Gesture Filter
 
-A live webcam effects tool controlled by hand gestures. Select an effect
-with your right hand, confirm it with your left fist, then stretch a
-prism, flip a live ASCII portrait, or tear the frame into a glitch ribbon.
+I started by drawing rectangles in OpenCV. A few experiments later, I was
+pulling my webcam feed apart with my hands.
 
-**Skills used:** Hand landmark tracking, gesture recognition, real-time
-image processing, masking, and motion trails.
+Gesture Filter turns a live webcam feed into five effects you can perform
+with hand gestures. Stretch a prism, flip a live ASCII portrait, or pinch
+one end of the frame and pull it into a glitch ribbon.
 
-**Stack:** Python · OpenCV · MediaPipe · NumPy
+**Skills used** · Hand landmark tracking, gesture recognition, real-time
+image compositing, polygon masking, and temporal blending.
 
-## Skills & tools
-
-| Area | What I work with |
-| --- | --- |
-| Android development | Flutter, Dart, Android Studio |
-| Computer vision | Python, OpenCV, MediaPipe, NumPy |
-| Development tools | Git, GitHub, VS Code |
-| Visual work | Photography, cinematography, DaVinci Resolve, Lightroom |
+[![Explore Gesture Filter](https://img.shields.io/badge/Explore_Gesture_Filter-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CodeWithZ4R/gesture-filter)
