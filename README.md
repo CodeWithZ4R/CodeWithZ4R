@@ -1,16 +1,33 @@
-## Hi there 👋
+<h1 align="center">Zareen Farhat Hazarika</h1>
+<p align="center"><strong>Computer vision • Creative coding • Cinematography</strong></p>
 
-<!--
-**CodeWithZ4R/CodeWithZ4R** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+```text
+$ whoami
+Zar / CodeWithZ4R
+B.Tech CSE student from Guwahati, Assam
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$ cat current-focus.txt
+Using computer vision to build effects I can perform on camera.
+```
+
+I’m a photographer and a computer science student. I like building things
+that start with a question I’d ask on a shoot. What if a webcam could hold
+onto motion? What if I could grab the frame with my hands and tear it open?
+
+## Featured project
+
+### [Gesture Filter](https://github.com/CodeWithZ4R/gesture-filter)
+
+A real-time webcam effects tool you perform with your hands. The right hand
+selects, the left fist confirms, and your fingertips can stretch a prism,
+flip an ASCII portrait, or pull the live image into a glitch ribbon.
+
+**Built with** Python · OpenCV · MediaPipe · NumPy
+
+## What I’m exploring
+
+- **Computer vision** — hand tracking, live image processing, and visual effects
+- **Image-making** — long exposure, motion trails, and cinematic color
+- **Creative coding** — turning ideas from photography into interactive tools
