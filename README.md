@@ -1,12 +1,20 @@
-<div align="center">
-  <img src="./assets/title-sequence.gif" width="100%" alt="CodeWithZ4R · Zareen Farhat Hazarika · Computer vision, mobile and web, image-making · Guwahati, Assam">
-</div>
+![Zareen Farhat Hazarika · CodeWithZ4R · Guwahati](assets/opening.svg)
 
 ## Hey, I’m Zar.
 
-I’m a B.Tech CSE student, photographer, and filmmaker from Guwahati. I’m working on Android apps with Flutter and Dart in Android Studio, and I’ve freelanced building websites with HTML, CSS, and JavaScript.
+**I shoot long exposures. Sometimes I write them in Python.** I’m a B.Tech CSE student, photographer, and filmmaker from Guwahati. My first OpenCV rectangle turned into a window where a moving hand leaves a trail of earlier frames. That experiment grew into Gesture Filter.
 
-A lot of my ideas start with an image I want to make. Gesture Filter started with a rectangle in OpenCV and ended with me pulling a live frame apart with my fingertips.
+I’m also building Android apps with Flutter and Dart in Android Studio. Before that, I freelanced building websites with HTML, CSS, and JavaScript.
+
+## Skills & tools
+
+![Python, C, C++, Dart, JavaScript, HTML5, CSS3](assets/skills-0.svg)
+
+![Flutter, Android Studio, OpenCV, MediaPipe, NumPy](assets/skills-1.svg)
+
+![Git, GitHub, VS Code, MySQL](assets/skills-2.svg)
+
+![Lightroom, DaVinci Resolve, FL Studio, Ableton Live, Cinematography, Photography](assets/skills-3.svg)
 
 ## Featured project
 
@@ -19,28 +27,13 @@ A lot of my ideas start with an image I want to make. Gesture Filter started wit
 
 <!-- When your demo is ready, add it directly under the project title. -->
 
-## Skills & tools
-
-<img src="./assets/skills.gif" width="100%" alt="Flutter, Dart, Android Studio, HTML5, CSS3, JavaScript, Python, OpenCV, and MediaPipe">
-
-| Area | What I work with |
-| --- | --- |
-| Mobile | Flutter, Dart, Android Studio |
-| Web | HTML, CSS, JavaScript · freelance website work |
-| Computer vision | Python, OpenCV, MediaPipe, NumPy |
-| Development | Git, GitHub, VS Code |
-| Photography and film | Photography, cinematography, Lightroom, DaVinci Resolve |
-
 ## Achievements & creative work
 
 | Role or project | What I did |
 | --- | --- |
 | **Google Gemini Student Ambassador** | Worked on campus outreach, the **Career Glow Up** event, and a short reel demonstrating Gemini features. |
 | **Photography Lead · KU Epic Creators Club** | Led photography work for university events and coordinated coverage with the team. Previously served as a creative team member. |
-| **Head of Photojournalism · Shrimanta Shankar Academy** | Led photojournalism during school. |
-| **Reality, Misremembered · Vol. 01** | Completed a seven-chapter photography portfolio, including *Hands of KU* and *The Art of Desire*. |
 | **KU TechBlitz** | Co-presented an *Interstellar*-themed tech talk for school students. |
-| **Postcards from Guwahati** | Created a photo series about the city, including a rain edition. |
 
 ## Connect with me
 
