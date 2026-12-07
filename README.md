@@ -1,5 +1,20 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Zareen Farhat Hazarika · Creative Coding · Mobile Development · Computer Vision">
+  <img src="assets/banner.png" width="100%" alt="Zareen Farhat Hazarika · Creative Coding · Android Development · Computer Vision">
+</p>
+
+<p align="center">
+  <a href="https://github.com/CodeWithZ4R/gesture-filter">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal.png">
+      <img src="assets/terminal.gif" width="100%" alt="Currently building Flutter apps and exploring computer vision. Latest project: Gesture Filter. Click to open the repository.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/B.Tech_CSE-FFD0B4?style=for-the-badge&amp;logo=bookstack&amp;logoColor=302136" alt="B.Tech CSE">
+  <img src="https://img.shields.io/badge/Guwahati%2C_Assam-BCE8DB?style=for-the-badge&amp;logo=openstreetmap&amp;logoColor=302136" alt="Guwahati, Assam">
+  <img src="https://img.shields.io/badge/Gemini_Student_Ambassador-D6C6F5?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=302136" alt="Google Gemini Student Ambassador">
 </p>
 
 ## Hey, I’m Zar.
